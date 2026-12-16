@@ -1,0 +1,28 @@
+# Windows build artifacts
+windows/output/result/*.exe
+windows/engine/Genesys.exe
+output/result/*.exe
+*.log
+
+# Android build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/third_party/
+android/app/src/main/jni/hev-socks5-tunnel/
+android/app/src/main/jniLibs/
+genesys-android/.gradle/
+genesys-android/build/
+genesys-android/app/build/
+genesys-android/local.properties
+genesys-android/.idea/
+genesys-android/third_party/
+genesys-android/app/src/main/jni/hev-socks5-tunnel/
+genesys-android/app/src/main/jniLibs/
+
+# OS & misc
+.DS_Store
+Thumbs.db
+*.zip
